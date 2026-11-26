@@ -1,0 +1,42 @@
+
+{
+    "type": "OBJECT",
+    "properties": {
+        "score": {
+            "type": "INTEGER",
+            "minimum": 0,
+            "maximum": 3,
+            "description": "Overall score for the student's mathematical reasoning."
+        },
+        "reasoning": {
+            "type": "STRING",
+            "description": "Explanation supporting the assigned score."
+        },
+        "strengths": {
+            "type": "ARRAY",
+            "items": {
+                "type": "STRING"
+            },
+            "description": "Correct elements of the student's mathematical reasoning."
+        },
+        "errors": {
+            "type": "ARRAY",
+            "items": {
+                "type": "STRING"
+            },
+            "description": "Errors or misconceptions identified in the response."
+        }
+    },
+    "required": [
+        "score",
+        "reasoning",
+        "strengths",
+        "errors"
+    ],
+    "propertyOrdering": [
+        "score",
+        "reasoning",
+        "strengths",
+        "errors"
+    ]
+}

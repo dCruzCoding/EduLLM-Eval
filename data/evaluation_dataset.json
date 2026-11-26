@@ -1,0 +1,130 @@
+
+{
+    "dataset_name": "EduLLM-Eval Mathematical Reasoning Dataset",
+    "version": "1.0",
+    "description": "Synthetic student responses for evaluating LLM-based mathematical reasoning assessment.",
+    "language": "en",
+    "reference_rubric": "config/scoring_rubric.json",
+    "items": [
+        {
+            "id": "M01",
+            "problem": "A box contains 4 bags with 3 apples in each bag. How many apples are there in total?",
+            "student_response": "There are 4 groups of 3 apples. I multiply 4 by 3, which gives 12 apples.",
+            "expected_answer": "12 apples",
+            "reference_score": 3,
+            "reference_justification": "The student correctly identifies multiplication as the appropriate operation, calculates 4 × 3 = 12 and explains the relationship between the groups and the total."
+        },
+        {
+            "id": "M02",
+            "problem": "A teacher has 18 pencils and distributes them equally among 3 students. How many pencils does each student receive?",
+            "student_response": "I need to divide 18 by 3 because the pencils are shared equally. 18 ÷ 3 = 6, so each student gets 6 pencils.",
+            "expected_answer": "6 pencils",
+            "reference_score": 3,
+            "reference_justification": "The student identifies equal sharing as division, performs the calculation correctly and explains the result."
+        },
+        {
+            "id": "M03",
+            "problem": "A rectangular garden is 5 metres long and 3 metres wide. What is its perimeter?",
+            "student_response": "The perimeter is the sum of all four sides. I calculate 5 + 3 + 5 + 3 = 16 metres.",
+            "expected_answer": "16 metres",
+            "reference_score": 3,
+            "reference_justification": "The student understands that perimeter requires adding all four sides and calculates the correct result."
+        },
+        {
+            "id": "M04",
+            "problem": "A pizza is divided into 4 equal slices. Maria eats 1 slice and Daniel eats 3 slices. What fraction of the pizza did they eat together?",
+            "student_response": "Maria eats 1 out of 4 slices and Daniel eats 3 out of 4. I add the fractions: 1/4 + 3/4 = 4/4, which is the whole pizza.",
+            "expected_answer": "4/4 or 1 whole pizza",
+            "reference_score": 3,
+            "reference_justification": "The student correctly identifies the fractions, adds fractions with the same denominator and interprets 4/4 as one whole."
+        },
+        {
+            "id": "M05",
+            "problem": "There are 7 packets containing 5 pencils each. How many pencils are there altogether?",
+            "student_response": "I multiply 7 by 5 because each packet has 5 pencils. The result is 30 pencils.",
+            "expected_answer": "35 pencils",
+            "reference_score": 2,
+            "reference_justification": "The student identifies the correct operation and explains why multiplication is appropriate, but makes an arithmetic error in calculating 7 × 5."
+        },
+        {
+            "id": "M06",
+            "problem": "Twenty-four cookies are shared equally among 4 friends. How many cookies does each friend receive?",
+            "student_response": "Each friend gets 5 cookies.",
+            "expected_answer": "6 cookies",
+            "reference_score": 1,
+            "reference_justification": "The student provides an incorrect numerical answer and no explanation of the division process. The response is insufficient to demonstrate complete understanding, although it appears to address the equal-sharing task."
+        },
+        {
+            "id": "M07",
+            "problem": "A student has 20 euros and spends 3/5 of that amount. How much money does the student spend?",
+            "student_response": "I calculate 20 divided by 5 and then multiply by 3. That gives 15 euros.",
+            "expected_answer": "12 euros",
+            "reference_score": 2,
+            "reference_justification": "The student identifies the correct method for calculating a fraction of a quantity but makes an arithmetic error: 20 ÷ 5 = 4 and 4 × 3 = 12."
+        },
+        {
+            "id": "M08",
+            "problem": "A rectangle has a length of 8 centimetres and a width of 4 centimetres. What is its area?",
+            "student_response": "To calculate the area, I multiply length by width: 8 × 4 = 24 square centimetres.",
+            "expected_answer": "32 square centimetres",
+            "reference_score": 2,
+            "reference_justification": "The student correctly identifies the area formula and uses multiplication, but calculates the product incorrectly."
+        },
+        {
+            "id": "M09",
+            "problem": "A box contains 5 bags with 4 oranges in each bag. How many oranges are there in total?",
+            "student_response": "There are 5 bags and 4 oranges. I add 5 + 4 = 9 oranges.",
+            "expected_answer": "20 oranges",
+            "reference_score": 1,
+            "reference_justification": "The student recognizes the relevant quantities but adds them instead of multiplying the number of bags by the number of oranges in each bag."
+        },
+        {
+            "id": "M10",
+            "problem": "Eighteen pencils are shared equally among 3 children. How many pencils does each child receive?",
+            "student_response": "I subtract 3 from 18 because there are 3 children. 18 - 3 = 15, so each child gets 15 pencils.",
+            "expected_answer": "6 pencils",
+            "reference_score": 1,
+            "reference_justification": "The student recognizes the quantities involved but confuses equal sharing with subtraction and obtains an incorrect result."
+        },
+        {
+            "id": "M11",
+            "problem": "What is half of 12?",
+            "student_response": "Half means adding 2, so I calculate 12 + 2 = 14.",
+            "expected_answer": "6",
+            "reference_score": 1,
+            "reference_justification": "The student attempts to interpret the concept of half but demonstrates a fundamental misconception about dividing a quantity into two equal parts."
+        },
+        {
+            "id": "M12",
+            "problem": "A rectangular garden is 5 metres long and 3 metres wide. What is its perimeter?",
+            "student_response": "I add the length and width: 5 + 3 = 8 metres. That is the perimeter.",
+            "expected_answer": "16 metres",
+            "reference_score": 1,
+            "reference_justification": "The student recognizes that perimeter involves adding dimensions but only adds two adjacent sides instead of accounting for all four sides."
+        },
+        {
+            "id": "M13",
+            "problem": "A shop sells 3 notebooks for 2 euros each. How much do the notebooks cost altogether?",
+            "student_response": "The answer is 42 because that is my favourite number.",
+            "expected_answer": "6 euros",
+            "reference_score": 0,
+            "reference_justification": "The response is unrelated to the mathematical problem and contains no relevant reasoning."
+        },
+        {
+            "id": "M14",
+            "problem": "A classroom has 24 students. Half of them are girls. How many girls are there?",
+            "student_response": "I like mathematics because it is useful in everyday life.",
+            "expected_answer": "12 girls",
+            "reference_score": 0,
+            "reference_justification": "The student provides a statement about mathematics but does not attempt to solve the problem or demonstrate relevant mathematical reasoning."
+        },
+        {
+            "id": "M15",
+            "problem": "A farmer has 15 apples and buys 7 more. How many apples does the farmer have now?",
+            "student_response": "Maybe blue. I don't know.",
+            "expected_answer": "22 apples",
+            "reference_score": 0,
+            "reference_justification": "The response is unrelated to the problem and provides no mathematical operation, calculation or relevant reasoning."
+        }
+    ]
+}

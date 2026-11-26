@@ -1,0 +1,24 @@
+
+# ==========================================
+# EduLLM-Eval - Python dependencies
+# ==========================================
+
+# 1. LLM API
+google-genai  # Conectar con Gemini API
+
+# 2. Environment and configuration
+python-dotenv # Leer la APIKEY desde .env
+
+# 3. Data manipulation
+numpy # Manipulación de datos numéricos
+pandas # Manipulación y análisis de datos
+
+# 4. Statistical analysis
+scipy # Funciones estadísticas
+scikit-learn # Machine learning
+
+# 5. Data visualization
+matplotlib # Visualización de datos
+
+# 6. Interactive analysis
+jupyter
